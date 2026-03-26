@@ -18,7 +18,7 @@ class Pickup(Voiture_moteur):
         self.puissance = puissance
     
     def klaxon(self):
-        pass
+        print('HUHUHUUUUUU')
 
 remorque = Pickup("Ford","60L","1200hp")
 remorque.klaxon()
